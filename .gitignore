@@ -1,0 +1,12 @@
+# patient-level data and report text: never commit
+private/*
+!private/README.md
+*.numbers
+*.xlsx
+*.csv
+!outputs/**/*.csv
+*.parquet
+*.pkl
+
+__pycache__/
+outputs/figures/*.png

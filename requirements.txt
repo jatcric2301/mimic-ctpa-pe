@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.24
+statsmodels>=0.14
+openpyxl>=3.1
+pyarrow>=14
+matplotlib>=3.8   # figures
+pillow>=10        # TIFF export
+numbers-parser>=4.10   # only needed to read .numbers registry files
